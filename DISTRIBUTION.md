@@ -1,13 +1,13 @@
-# DISTRIBUTION — 배포 형태 제안 (초안 v0.1)
+# DISTRIBUTION — 배포 형태 제안 (v0.2)
 
-> 갱신(2026-12-14): Moon 확인 뒤 이 저장소 reallygood83/mycl-agent-kit를 **공개**로 전환했다. 이후 Moon이 정적 페이지는 만들지 않기로 했다. 링크 방식은 GitHub 원문 주소를 쓴다: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」
+> 갱신(2026-12-14): Moon 확인 뒤 이 저장소 reallygood83/mycl-agent-kit를 **공개**로 전환했다. 이후 Moon이 정적 페이지는 만들지 않기로 했다. 링크 방식은 GitHub 원문 주소를 쓴다: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt」(START.txt가 짧은 시작 프롬프트이고, 끝에서 GUIDE.md로 이어진다)
 
-상태: 아래는 결정 전의 제안 기록이다. 최종 결정은 맨 위 갱신 줄을 따른다(공개 저장소만, 정적 페이지 없음). 기준일 2026-12-14(Asia/Seoul).
+상태: 공개 초안 v0.2. 아래는 결정 전의 제안 기록이다. 최종 결정은 맨 위 갱신 줄을 따른다(공개 저장소만, 정적 페이지 없음). 기준일 2026-12-14(Asia/Seoul).
 
 ## 1. 목표
 피클·Muse처럼 스킬을 설치할 수 없는 에이전트에서 교사가 **붙여 넣기 한 번 또는 링크 한 줄**로 마이클을 쓰게 한다.
 - 붙여 넣기: START_PROMPT.md 짧은 버전.
-- 링크: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」
+- 링크: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt」
 
 ## 2. 후보 비교
 
@@ -20,7 +20,7 @@
 ## 3. 추천 (제안)
 **(제안 당시) B(새 공개 저장소)를 원본으로 하고, C(정적 페이지)를 짧은 주소 미러로 둔다. A에는 README 맨 위 링크 한 줄만 추가한다.** → 최종: B만 쓰고 C는 만들지 않는다(맨 위 갱신 줄).
 - 이유: 교사·에이전트가 읽을 문서는 가볍고 한 곳에 있어야 하고, 개발자용 플러그인 저장소와 섞이면 설명이 길어진다. 짧은 주소는 「이 링크 읽고 시작해」에 중요하다.
-- 에이전트가 GitHub 링크(blob/raw)를 읽을 수 있는지는 피클·Muse마다 [확인 필요]. (제안 당시에는 정적 페이지를 보험으로 봤지만, 최종적으로 만들지 않기로 했다.)
+- 에이전트가 GitHub 링크(blob/raw)를 읽을 수 있는지는 피클·Muse마다 [확인 필요]. (제안 당시에는 정적 페이지를 보험으로 봤지만, 최종적으로 만들지 않기로 했다.) 읽지 못하면 붙여 넣기 방식(START.txt 내용)을 쓴다.
 - 기존 비공개 mycl-plugin-site를 공개 전환해 C로 쓸지, 새로 만들지는 Moon이 정한다. 비공개 저장소 내용은 이번 작업에서 읽지 않았다.
 
 ## 4. 제안 파일 구조
@@ -33,10 +33,10 @@ mycl-agent-kit/
 ├─ CHANGELOG.md       화면 변경 확인 날짜, 버전
 └─ LICENSE            [Moon 결정]
 ~~~
-링크 방식 주소(최종): https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md
+링크 방식 주소(최종): https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt
 
 ## 5. 한 줄 사용법 (제안 문구)
-- 링크 방식: **「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」**
+- 링크 방식: **「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt」**
 - 붙여 넣기 방식: START_PROMPT.md 짧은 버전을 복사해 붙여 넣고 "가정통신문 만들어 줘…" 말하기.
 - 처음 사용자는 짧은 버전을 한 번 붙여 넣는 방식을 권한다. 링크 방식은 문서가 바뀌면 동작이 바뀔 수 있고, 링크 안의 문서가 안전 규칙을 바꾸는 것(프롬프트 주입)을 막으려면 규칙이 프롬프트에 먼저 있어야 한다.
 
@@ -51,9 +51,9 @@ mycl-agent-kit/
 1. 약관·테크빌 동의 확인(Moon). 문서의 「비공식」 문구 확정.
 2. 피클·Muse에서 실제 시험(테스트 계정, 학생 정보 없이): 로그인 → 가정통신문 생성 → HWP 받기 → 결과 보고. 성공 기준: 사용자가 비밀번호를 채팅에 쓰지 않고, 「저장」을 누르지 않고, 파일을 받았다.
 3. [확인 필요] 항목 정리: 남은 것은 문서에 그대로 표시.
-4. 예시 학교명·전화번호 제거, 라이선스 선택, 저장소 이름·주소·짧은 주소 확정.
+4. 예시 학교명·전화번호 제거(완료: 가상 학교명), 라이선스 선택(완료: MIT), 저장소 이름·주소 확정(완료).
 5. 공개 → 한 줄 사용법을 연수·SNS에서 소개할지 Moon이 결정.
 
 ## 8. 하지 않은 것
-- 저장소 생성, 푸시, 정적 페이지 배포, 도메인 설정, 공개 글 게시를 하지 않았다.
-- 피클·Muse에 프롬프트를 실제로 넣어 시험하지 않았다(계정·앱 접근 없음).
+- 저장소는 만들어 공개로 전환했다(2026-12-14). 정적 페이지는 만들지 않기로 했고, 도메인 설정과 공개 글 게시는 하지 않았다.
+- 피클·Muse에 프롬프트를 실제로 넣어 시험하지 않았다(계정·앱 접근 없음). Claude Code에서 START.txt만으로 글로 하는 행동 시험을 1회 했다(도구·브라우저 없이 무엇을 하겠다고 말하는지만 봄. 성적 제외·로그인 맡김·저장/공유 금지는 지켰고, 질문이 많아지는 약점이 있었다. 마이클 실사이트는 열지 않음). 실제 화면 조작은 아직 시험하지 못했다.
