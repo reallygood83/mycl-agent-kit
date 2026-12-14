@@ -1,0 +1,10 @@
+.env
+.env.*
+*.cookie
+*cookies*
+storageState*.json
+*profile*/
+*.hwp
+*.hwpx
+.DS_Store
+.vercel
