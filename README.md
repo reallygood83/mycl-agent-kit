@@ -1,15 +1,19 @@
+**한 줄 사용법: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」**
+
+바로가기: [START_PROMPT.md](START_PROMPT.md) (붙여 넣는 시작 프롬프트) · [START.txt 원문](https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt) · [GUIDE.md 원문](https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md)
+
 # 마이클 에이전트 키트 (mycl-agent-kit)
 
 > **비공식 안내입니다. 테크빌교육 공식 제품이 아닙니다.** 마이클(MyClass, mycl.io)은 테크빌교육의 서비스이며, 이 키트는 테크빌교육과 관계없는 개인이 만든 사용 안내입니다.
 > 공식 표기는 「마이클 / MyClass」, 도메인은 mycl.io입니다.
-> 상태: **비공개 초안 v0.1** (2026-12-14, Asia/Seoul). 공개·배포는 Moon 확인 뒤에만 합니다.
+> 상태: **공개 초안 v0.1** (2026-12-14, Asia/Seoul).
 
 피클·Meta Muse·그록봇·Claude Code·Codex 같은 AI 에이전트에 **붙여 넣기 한 번** 또는 **링크 한 줄**을 주면 마이클을 쓰도록 돕는 문서 묶음입니다. 설치할 프로그램이 없습니다.
 
 ## 한 줄 사용법
 
-- 링크 방식: **「이 링크 읽고 마이클 시작해줘: [배포 주소]」**
-- 붙여 넣기 방식: [START_PROMPT.md](START_PROMPT.md)의 **A. 짧은 버전**(또는 [START.txt](START.txt))을 복사해 에이전트 채팅에 붙여 넣고, 만들고 싶은 문서를 말합니다. 예: "가정통신문 만들어 줘. 12월 20일 해솔초 겨울방학 안내."
+- 링크 방식: **「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」** (맨 위와 같음)
+- 붙여 넣기 방식: [START_PROMPT.md](START_PROMPT.md)의 **A. 짧은 버전**(또는 [START.txt](START.txt), [원문 링크](https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/START.txt))을 복사해 에이전트 채팅에 붙여 넣고, 만들고 싶은 문서를 말합니다. 예: "가정통신문 만들어 줘. 12월 20일 해솔초 겨울방학 안내."
 - 처음에는 짧은 버전을 한 번 붙여 넣는 방식을 권합니다. 안전 규칙이 프롬프트 안에 들어 있어서, 링크된 문서가 바뀌어도 규칙이 약해지지 않습니다.
 
 ## 효과성
@@ -30,7 +34,7 @@
 
 **측정한 수치**
 - 짧은 시작 프롬프트(START_PROMPT.md A) 길이: **1,205자** (공백·줄바꿈 포함, 26줄). 줄바꿈을 빼면 1,180자, 공백·줄바꿈을 모두 빼면 970자.
-- 링크 방식 사용 문장 「이 링크 읽고 마이클 시작해줘: [배포 주소]」 길이: **25자** (「[배포 주소]」 자리 포함). 주소 앞부분 「이 링크 읽고 마이클 시작해줘:」만 세면 17자. 실제 주소가 정해지면 전체 길이는 다시 잰다.
+- 링크 방식 사용 문장 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」 길이: **93자** (공백 포함, 실제 GUIDE 원문 주소 포함).
 
 그 밖의 효과 수치(시간 절약, 성공률, 사용자 만족도 등)는 아직 재지 않았으므로 **측정 예정**입니다.
 
@@ -67,16 +71,10 @@
 | [GUIDE.md](GUIDE.md) | 에이전트용 사용 설명서(메뉴 지도, 도구 주소, 입력 칸·글자 수, 자주 생기는 문제, 눌러도 되는/안 되는 버튼) |
 | [LOGIN.md](LOGIN.md) | 로그인 방식 비교·추천, 피클·Muse 흐름, 반자동 모드 |
 | [DISTRIBUTION.md](DISTRIBUTION.md) | 배포 형태 제안, 한 줄 사용법, 공개 전 점검표 |
-| [index.html](index.html) | 정적 미러 페이지(나중에 Vercel 기본 주소에 올릴 수 있음, 아직 배포 안 함) |
 | [CHANGELOG.md](CHANGELOG.md) | 변경 이력 |
 | [LICENSE](LICENSE) | MIT 라이선스 |
 
-## 정적 미러 페이지
-
-`index.html`과 `vercel.json`은 나중에 Vercel 기본 주소(예: `*.vercel.app`)에 올릴 수 있게 준비한 것입니다. **아직 배포하지 않았습니다.** 커스텀 도메인은 Moon이 정합니다.
-배포하면 이런 주소를 쓸 수 있게 설정했습니다: `/`(안내 페이지), `/START`(짧은 시작 프롬프트 일반 텍스트), `/GUIDE.md`, `/LOGIN.md`, `/START_PROMPT.md`.
-
-## 공개 전 점검 (남은 것)
+## 남은 확인
 
 - 피클·Muse·그록봇·Claude Code·Codex에서 실제 시험(테스트 계정, 학생 정보 없이).
 - 시간·클릭 수·성공률 측정.

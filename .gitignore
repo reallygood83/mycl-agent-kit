@@ -7,4 +7,3 @@ storageState*.json
 *.hwp
 *.hwpx
 .DS_Store
-.vercel

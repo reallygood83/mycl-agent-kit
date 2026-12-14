@@ -1,13 +1,13 @@
 # DISTRIBUTION — 배포 형태 제안 (초안 v0.1)
 
-> 갱신(2026-12-14): Moon 확인 뒤 이 저장소 reallygood83/mycl-agent-kit를 **공개**로 전환했다. 정적 페이지는 Vercel 기본 주소에만 둔다.
+> 갱신(2026-12-14): Moon 확인 뒤 이 저장소 reallygood83/mycl-agent-kit를 **공개**로 전환했다. 이후 Moon이 정적 페이지는 만들지 않기로 했다. 링크 방식은 GitHub 원문 주소를 쓴다: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」
 
-상태: **제안만. 배포·푸시·공개는 하지 않았다.** Moon이 확인한 뒤에 한다. 기준일 2026-12-14(Asia/Seoul).
+상태: 아래는 결정 전의 제안 기록이다. 최종 결정은 맨 위 갱신 줄을 따른다(공개 저장소만, 정적 페이지 없음). 기준일 2026-12-14(Asia/Seoul).
 
 ## 1. 목표
 피클·Muse처럼 스킬을 설치할 수 없는 에이전트에서 교사가 **붙여 넣기 한 번 또는 링크 한 줄**로 마이클을 쓰게 한다.
 - 붙여 넣기: START_PROMPT.md 짧은 버전.
-- 링크: 「이 링크 읽고 마이클 시작해줘: [배포 후 주소]」
+- 링크: 「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」
 
 ## 2. 후보 비교
 
@@ -15,7 +15,7 @@
 |---|---|---|---|
 | **A. 기존 mycl-plugin-public 확장** (예: docs/agent-kit/) | 이미 공개된 reallygood83/mycl-plugin-public 안에 폴더 추가 | 기존 저장소와 신뢰·검색 노출 재사용, 한 곳에서 관리, 선택자 파일(selectors.json)·카탈로그(catalog.json)와 같은 곳이라 갱신이 쉬움 | 저장소가 개발자용(Claude Code·Codex 설치, Node 필요)이라 교사가 길을 잃기 쉬움. README가 이미 길다. 에이전트가 긴 저장소에서 문서를 찾아야 함 |
 | **B. 새 공개 저장소** (이름 제안: mycl-agent-kit) | 문서 전용(START_PROMPT, GUIDE, LOGIN, README). 코드 없음 | 교사용으로 가볍고 링크가 짧다. 변경 이력·버전 태그를 따로 관리. 설치 필요 없음. 비공식 문구와 라이선스를 이 저장소 기준으로 명확히 | 저장소가 하나 더 생김. 두 저장소의 선택자·도구 목록을 맞추는 일 |
-| **C. 짧은 주소의 정적 페이지** | GitHub Pages 또는 Vercel 같은 정적 호스팅에 같은 파일을 올림. /START, /GUIDE.md, /LOGIN.md | 짧고 외우기 쉬운 링크, 에이전트가 읽기 쉬운 일반 텍스트(llms.txt 방식). 교사 안내 페이지로도 쓸 수 있음 | 호스팅·도메인 관리. 도메인은 [확인 필요](Moon 소유 도메인 또는 서브도메인). 비공개 mycl-plugin-site(홍보·설치 안내 페이지, 2026-11-12 갱신)와의 관계 정리 필요 |
+| **C. 짧은 주소의 정적 페이지** | GitHub Pages 같은 정적 호스팅에 같은 파일을 올림. /START, /GUIDE.md, /LOGIN.md | 짧고 외우기 쉬운 링크, 에이전트가 읽기 쉬운 일반 텍스트(llms.txt 방식). 교사 안내 페이지로도 쓸 수 있음 | 호스팅·도메인 관리. 도메인은 [확인 필요](Moon 소유 도메인 또는 서브도메인). 비공개 mycl-plugin-site(홍보·설치 안내 페이지, 2026-11-12 갱신)와의 관계 정리 필요 |
 
 ## 3. 추천 (제안)
 **B(새 공개 저장소)를 원본으로 하고, C(정적 페이지)를 짧은 주소 미러로 둔다. A에는 README 맨 위 링크 한 줄만 추가한다.**
@@ -36,7 +36,7 @@ mycl-agent-kit/
 정적 페이지 주소 구조(제안): [짧은 주소]/START(짧은 버전 일반 텍스트), /GUIDE.md, /LOGIN.md. 도메인은 [확인 필요].
 
 ## 5. 한 줄 사용법 (제안 문구)
-- 링크 방식: **「이 링크 읽고 마이클 시작해줘: [배포 후 주소]」**
+- 링크 방식: **「이 링크 읽고 마이클 시작해줘: https://raw.githubusercontent.com/reallygood83/mycl-agent-kit/main/GUIDE.md」**
 - 붙여 넣기 방식: START_PROMPT.md 짧은 버전을 복사해 붙여 넣고 "가정통신문 만들어 줘…" 말하기.
 - 처음 사용자는 짧은 버전을 한 번 붙여 넣는 방식을 권한다. 링크 방식은 문서가 바뀌면 동작이 바뀔 수 있고, 링크 안의 문서가 안전 규칙을 바꾸는 것(프롬프트 주입)을 막으려면 규칙이 프롬프트에 먼저 있어야 한다.
 
